@@ -1,0 +1,14 @@
+day1_basics.py
+# Day 1 - Python Basics
+
+name = "Rithika"
+age = 18
+height = 5.4
+
+print("Name:", name)
+print("Age:", age)
+print("Height:", height)
+
+print(type(name))
+print(type(age))
+print(type(height))
